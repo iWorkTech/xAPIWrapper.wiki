@@ -8,6 +8,6 @@
 ## Quick Start Notes:
 1. TINCAN Standard Library is a .NET Standard 1.6 compatible library
 2. It's an xAPIWrapper port, implemented in c# to interface with any LRS
-3. The library can be used with plaftfroms that support the .NET Standard
-4. The xAPIWrapper eliminated the need for client/end user to know the internals of the TINCAN specification
-5. The xAPIWrapper implemention makes is as a adding Log statetment to your projects
+3. The library can be used with platforms that support the .NET Standard
+4. The xAPIWrapper eliminates the need for client/end user to know the internals of the TINCAN specification
+5. The xAPIWrapper implementation makes is as a adding Log statement to your projects
