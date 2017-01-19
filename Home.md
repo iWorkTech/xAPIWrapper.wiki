@@ -1,4 +1,5 @@
-# Welcome to the xAPIWrapper - a .NET Standard Library for interfacing with any Learning Record Store (LRS)
+# Welcome to the C# xAPIWrapper
+### A .NET Standard Library for interfacing with any Learning Record Store (LRS)
 - **ver v1.0.0 Beta
 - More information about xAPI/TINCAN can be found here [ADL](https://www.adlnet.gov/adl-research/performance-tracking-analysis/experience-api/)
 - For technical documentation please refer to this site [TINCAN API](http://tincanapi.com/)
